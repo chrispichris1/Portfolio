@@ -28,7 +28,7 @@ Business
 Analytics
 
 * Microsoft Excel
-* SQL (Learning)
+* SQL
 * Power BI (Learning)
 * Git & GitHub
 * Data Visualization
@@ -36,8 +36,8 @@ Analytics
 Software
 
 * Oracle NetSuite
-* Salesforce
-* HubSpot
+* VSCode
+* Generative AI (ChatGPT, Claude, Gemini)
 * Salesloft
 
 ## Connect With Me
